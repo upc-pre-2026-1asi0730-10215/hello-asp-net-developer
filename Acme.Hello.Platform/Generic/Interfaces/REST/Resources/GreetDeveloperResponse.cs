@@ -1,4 +1,5 @@
 ﻿namespace Acme.Hello.Platform.Generic.Interfaces.REST.Resources;
+
 /// <summary>
 /// Represents a response resource for greeting a developer.
 /// </summary>
